@@ -74,5 +74,5 @@ terraform destroy -var-file=variables.tfvars --auto-approve
 ✅ **Amazon CloudFront (CDN)** – Faster content delivery worldwide  
 ✅ **SSL/TLS Encryption** – Secure communication with ACM  
 
----
+
 
